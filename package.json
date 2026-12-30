@@ -1,0 +1,9 @@
+{
+  "name": "official-exchange-rates-actor",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Apify Actor: latest official central bank and tax authority exchange rates.",
+  "scripts": { "start": "node src/main.js", "test": "node --test" },
+  "dependencies": { "apify": "^3.2.0" },
+  "license": "MIT"
+}

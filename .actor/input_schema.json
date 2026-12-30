@@ -1,0 +1,34 @@
+{
+  "title": "Official exchange rates input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "banks": {
+      "title": "Sources",
+      "type": "array",
+      "description": "Codes of the central banks or tax authorities to read, for example ecb, fed, boe, hmrc. Full list: https://allratestoday.com/central-bank-rates-api/institutions/",
+      "editor": "stringList",
+      "prefill": ["ecb", "boe"],
+      "default": ["ecb"]
+    },
+    "source": {
+      "title": "From currency",
+      "type": "string",
+      "description": "Three-letter code, for example USD. Leave both currencies empty to get each source's full table.",
+      "editor": "textfield"
+    },
+    "target": {
+      "title": "To currency",
+      "type": "string",
+      "description": "Three-letter code, for example EUR.",
+      "editor": "textfield"
+    },
+    "apiKey": {
+      "title": "AllRatesToday API key",
+      "type": "string",
+      "description": "Needed for tax and customs authorities and for some central banks. Free at https://allratestoday.com/register. Leave empty for the ECB and most central banks.",
+      "editor": "textfield",
+      "isSecret": true
+    }
+  }
+}
