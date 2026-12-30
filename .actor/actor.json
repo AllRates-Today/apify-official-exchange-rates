@@ -1,7 +1,7 @@
 {
   "actorSpecification": 1,
-  "name": "official-exchange-rates",
-  "title": "Official Central Bank Exchange Rates",
+  "name": "central-bank-exchange-rates",
+  "title": "Central Bank Exchange Rates",
   "description": "Get the latest official exchange rates of the ECB, Federal Reserve, Bank of England and other central banks as a clean dataset, with the date each rate belongs to.",
   "version": "1.0",
   "buildTag": "latest",
@@ -13,10 +13,23 @@
       "views": {
         "rates": {
           "title": "Rates",
-          "transformation": { "fields": ["bank", "rateDate", "source", "target", "rate", "rateType", "derived"] },
-          "display": { "component": "table" }
+          "transformation": {
+            "fields": [
+              "bank",
+              "rateDate",
+              "source",
+              "target",
+              "rate",
+              "rateType",
+              "derived"
+            ]
+          },
+          "display": {
+            "component": "table"
+          }
         }
       }
     }
-  }
+  },
+  "output": "./output_schema.json"
 }

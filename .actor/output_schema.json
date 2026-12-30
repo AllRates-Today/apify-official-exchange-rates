@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Official exchange rates output",
+  "properties": {
+    "rates": {
+      "type": "string",
+      "title": "Rates",
+      "description": "One row per currency pair, with the date the rate belongs to and the institution that set it.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=rates"
+    }
+  }
+}

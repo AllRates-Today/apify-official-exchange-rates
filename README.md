@@ -1,4 +1,4 @@
-# Official Central Bank Exchange Rates
+# Central Bank Exchange Rates
 
 This Actor returns the latest **official exchange rates** set by central banks, tax offices and customs authorities, as one clean table. Each row carries the date the rate belongs to and the institution that set it, so you can use it for invoices, VAT, customs and month-end work.
 
