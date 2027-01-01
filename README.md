@@ -31,3 +31,5 @@ This Actor returns the latest **official exchange rates** set by central banks, 
 - Past dates need a paid plan and are not part of this Actor.
 
 Made by [AllRatesToday](https://allratestoday.com/). Source code: [GitHub](https://github.com/AllRates-Today/apify-official-exchange-rates).
+
+<sub>AllRatesToday is a trading name of ALLRATESTODAY LIMITED, registered in England and Wales, company number 17660007.</sub>
